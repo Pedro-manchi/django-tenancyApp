@@ -1,0 +1,16 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% for receipt in receipts %}
+    <h1>name:{{receipt.student_name}}</h1>
+    <h2>receipt_id: {{receipt.Receipt_num}}</h2>
+    <p>descr: {{receipt.description}}</p>
+    <p>Date: {{receipt.date_issued }}</p>
+    <p>Amm: {{receipt.amount}}</p>
+    {% endfor %}
+</body>
+</html>
